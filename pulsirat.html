@@ -787,10 +787,6 @@
     if (k === 'p' || k === 'P' || k === 'Escape') { togglePause(); return; }
     if (k === 'm' || k === 'M') { setMuted(!muted); return; }
     if (state !== 'playing') return;
-    if (qte.active && qte.type.indexOf('dodge') === 0) {
-      if (k === 'ArrowLeft' || k === 'a' || k === 'A') { resolveQte(qte.type === 'dodgeR'); return; }
-      if (k === 'ArrowRight' || k === 'd' || k === 'D') { resolveQte(qte.type === 'dodgeL'); return; }
-    }
     if (k === 'ArrowUp' || k === 'w' || k === 'W' || k === ' ') actionJump();
     else if (k === 'ArrowDown' || k === 's' || k === 'S') actionSlide();
   });
