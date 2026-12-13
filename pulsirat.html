@@ -575,39 +575,34 @@
   function spawnQte() {
     qte.active = true;
     qte.attempts++;
-    var bag = ['jump', 'slide', 'dodgeL', 'dodgeR'];
-    qte.type = bag[Math.floor(Math.random() * bag.length)];
+    qte.type = Math.random() > 0.5 ? 'snake' : 'godzilla';
     qte.window = DIFF[difficulty].qteWindow;
     qte.deadline = gameTime + qte.window;
     qteCard.classList.remove('hidden', 'success', 'miss', 'slideQ', 'dangerQ');
     hideGhosts();
-    if (qte.type === 'jump') {
+    if (qte.type === 'snake') {
+      snakeEl.classList.add('show');
+      snakeEl.style.transform = 'translateX(-50%) scale(0.35)';
       qteIcon.innerHTML = '&#9650;';
       qteLabel.textContent = 'JUMP!';
       qteKey.textContent = isTouch ? 'Swipe up!' : 'Press ↑ / SPACE or tap ▲';
+      showToast('SNAKE! JUMP!');
       toneSlide(520, 760, 0.18, 0.07);
-    } else if (qte.type === 'slide') {
-      qteCard.classList.add('slideQ');
+    } else {
+      godzillaEl.classList.add('show');
+      godzillaEl.style.transform = 'translateX(-50%) scale(0.35)';
+      qteCard.classList.add('dangerQ');
       qteIcon.innerHTML = '&#9660;';
       qteLabel.textContent = 'SLIDE!';
       qteKey.textContent = isTouch ? 'Swipe down!' : 'Press ↓ / S or tap ▼';
-      toneSlide(340, 240, 0.18, 0.07);
-    } else if (qte.type === 'dodgeL') {
-      // deadly hazard on the right — move LEFT
-      qteCard.classList.add('dangerQ');
-      ghostLeftEl.classList.add('show');
-      qteIcon.innerHTML = '&#9664;';
-      qteLabel.textContent = 'MOVE LEFT!';
-      qteKey.textContent = isTouch ? 'Tilt / drag left!' : 'Press ← or move mouse left!';
-      toneSlide(220, 140, 0.22, 0.10);
-    } else {
-      // deadly hazard on the left — move RIGHT
-      qteCard.classList.add('dangerQ');
-      ghostRightEl.classList.add('show');
-      qteIcon.innerHTML = '&#9654;';
-      qteLabel.textContent = 'MOVE RIGHT!';
-      qteKey.textContent = isTouch ? 'Tilt / drag right!' : 'Press → or move mouse right!';
-      toneSlide(220, 140, 0.22, 0.10);
+      showToast('GODZILLA! SLIDE!');
+      toneSlide(160, 90, 0.3, 0.12);
+      // stomp shockwave knocks your balance
+      balanceX = Math.max(-1.6, Math.min(1.6, balanceX + (Math.random() > 0.5 ? 0.38 : -0.38)));
+      stage.classList.remove('shake');
+      void stage.offsetWidth;
+      stage.classList.add('shake');
+      setTimeout(function () { stage.classList.remove('shake'); }, 500);
     }
     qteTimerFill.style.width = '100%';
   }
