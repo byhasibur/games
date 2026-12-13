@@ -657,11 +657,11 @@
   function actionJump() {
     if (state === 'menu' || state === 'over' || state === 'won') { startGame(); return; }
     if (state !== 'playing' || !qte.active) return;
-    resolveQte(qte.type === 'jump');
+    resolveQte(qte.type === 'snake');
   }
   function actionSlide() {
     if (state !== 'playing' || !qte.active) return;
-    resolveQte(qte.type === 'slide');
+    resolveQte(qte.type === 'godzilla');
   }
 
   function progressNow() {
