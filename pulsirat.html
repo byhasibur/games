@@ -888,7 +888,7 @@
     }
     var inputDir = kbDir !== 0 ? kbDir : (dragDir !== 0 ? dragDir : tiltInput);
     inputDir = Math.max(-1, Math.min(1, inputDir));
-    vx += (inputDir * 14 - vx * 7) * dt;
+    vx += (inputDir * 11 - vx * 7) * dt;
     if (inputDir === 0) {
       if (mouseActive) vx += (mouseTarget - balanceX) * 18 * dt; // mouse position steer
       else vx += -balanceX * 3 * dt; // gently recentres when no input
