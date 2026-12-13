@@ -916,7 +916,7 @@
       gust.warnT -= dt;
       if (gust.warnT <= 0) {
         gust.warn = false; gust.active = true;
-        gust.dur = 2.2 + Math.random() * 1.6;
+        gust.dur = 1.6 + Math.random() * 0.9;
         showToast(gust.dir > 0 ? 'WIND →' : '← WIND');
       }
     } else if (gust.active) {
