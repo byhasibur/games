@@ -730,6 +730,7 @@
     state = 'won';
     qte.active = false;
     hideGhosts();
+    stage.style.transform = '';
     qteCard.classList.add('hidden');
     try { video.pause(); } catch (e) {}
     toneSlide(440, 880, 0.6, 0.08);
