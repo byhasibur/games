@@ -434,9 +434,9 @@
   var difficulty = 'normal';
   try { var savedDiff = localStorage.getItem('pulsiratDiff'); if (savedDiff === 'easy' || savedDiff === 'hard' || savedDiff === 'normal') difficulty = savedDiff; } catch (e) {}
   var DIFF = {
-    easy:   { sway: 0.55, gustEvery: [9, 14], gustForce: 6.5,  qteWindow: 2.6, qteEvery: [8, 12],   deadlyMiss: false, railingEvery: [16, 24], railingDur: [7, 10] },
-    normal: { sway: 0.85, gustEvery: [6, 10], gustForce: 8,    qteWindow: 2.2, qteEvery: [6, 10],   deadlyMiss: false, railingEvery: [12, 18], railingDur: [8, 12] },
-    hard:   { sway: 1.25, gustEvery: [4, 7],  gustForce: 10.5, qteWindow: 1.7, qteEvery: [4.5, 7],  deadlyMiss: true,  railingEvery: [9, 13],  railingDur: [10, 14] }
+    easy:   { sway: 0.35, gustEvery: [9, 14], gustForce: 5,   qteWindow: 3.0, qteEvery: [8, 12],   deadlyMiss: false, railingEvery: [16, 24], railingDur: [7, 10] },
+    normal: { sway: 0.55, gustEvery: [6, 10], gustForce: 6.5, qteWindow: 2.4, qteEvery: [6, 10],   deadlyMiss: false, railingEvery: [12, 18], railingDur: [8, 12] },
+    hard:   { sway: 0.8,  gustEvery: [4, 7],  gustForce: 8.5, qteWindow: 1.9, qteEvery: [4.5, 7],  deadlyMiss: true,  railingEvery: [9, 13],  railingDur: [10, 14] }
   };
   function randRange(r) { return r[0] + Math.random() * (r[1] - r[0]); }
   var mistakes = 0, redFlash = 0;
