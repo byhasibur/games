@@ -86,6 +86,14 @@
     50% { transform:translateY(-14px) scale(1.04); }
   }
   .ghost svg { width:100%; height:auto; display:block; }
+  .monster {
+    position:absolute; left:50%; opacity:0; pointer-events:none; z-index:8;
+    transition:opacity .25s ease; filter:drop-shadow(0 14px 28px rgba(0,0,0,.75));
+  }
+  #snakeEl { bottom:15%; width:min(330px, 62vw); }
+  #godzillaEl { top:11%; width:min(360px, 68vw); }
+  .monster.show { opacity:1; }
+  .monster svg { width:100%; height:auto; display:block; }
   #diffRow { margin-top:14px; display:flex; gap:8px; justify-content:center; align-items:center; flex-wrap:wrap; }
   .diffLabel { font-size:11px; letter-spacing:2px; color:#ffd678; font-weight:bold; width:100%; }
   .diffBtn {
