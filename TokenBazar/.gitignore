@@ -1,0 +1,4 @@
+.venv/
+cloudflared.exe
+*.log
+__pycache__/

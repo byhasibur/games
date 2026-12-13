@@ -1,0 +1,328 @@
+model_list:
+  - model_name: deepseek-deepseek-v4.1-flash-free
+    litellm_params:
+      model: openai/deepseek/deepseek-v4.1-flash-free
+      api_base: https://api.xkiro.com/v1
+      api_key: sk-xt-bfb923cf26ea494745b3c91776f1644b1fca09d60ffe1268
+    model_info:
+      mode: chat
+  - model_name: z-ai-glm-5.3-flash-free
+    litellm_params:
+      model: openai/z-ai/glm-5.3-flash-free
+      api_base: https://api.xkiro.com/v1
+      api_key: sk-xt-bfb923cf26ea494745b3c91776f1644b1fca09d60ffe1268
+    model_info:
+      mode: chat
+  - model_name: minimax-minimax-m3.1-flash-free
+    litellm_params:
+      model: openai/minimax/minimax-m3.1-flash-free
+      api_base: https://api.xkiro.com/v1
+      api_key: sk-xt-bfb923cf26ea494745b3c91776f1644b1fca09d60ffe1268
+    model_info:
+      mode: chat
+  - model_name: qwen-qwen3.8-omni-flash-free
+    litellm_params:
+      model: openai/qwen/qwen3.8-omni-flash:free
+      api_base: https://api.xkiro.com/v1
+      api_key: sk-xt-bfb923cf26ea494745b3c91776f1644b1fca09d60ffe1268
+    model_info:
+      mode: chat
+  - model_name: qwen-qwen3.8-max-free
+    litellm_params:
+      model: openai/qwen/qwen3.8-max:free
+      api_base: https://api.xkiro.com/v1
+      api_key: sk-xt-bfb923cf26ea494745b3c91776f1644b1fca09d60ffe1268
+    model_info:
+      mode: chat
+  - model_name: qwen-qwen3.8-max-preview-free
+    litellm_params:
+      model: openai/qwen/qwen3.8-max-preview:free
+      api_base: https://api.xkiro.com/v1
+      api_key: sk-xt-bfb923cf26ea494745b3c91776f1644b1fca09d60ffe1268
+    model_info:
+      mode: chat
+  - model_name: qwen-qwen3.7-max-free
+    litellm_params:
+      model: openai/qwen/qwen3.7-max:free
+      api_base: https://api.xkiro.com/v1
+      api_key: sk-xt-bfb923cf26ea494745b3c91776f1644b1fca09d60ffe1268
+    model_info:
+      mode: chat
+  - model_name: qwen-qwen3.7-plus-free
+    litellm_params:
+      model: openai/qwen/qwen3.7-plus:free
+      api_base: https://api.xkiro.com/v1
+      api_key: sk-xt-bfb923cf26ea494745b3c91776f1644b1fca09d60ffe1268
+    model_info:
+      mode: chat
+  - model_name: qwen-qwen3.7-flash-free
+    litellm_params:
+      model: openai/qwen/qwen3.7-flash:free
+      api_base: https://api.xkiro.com/v1
+      api_key: sk-xt-bfb923cf26ea494745b3c91776f1644b1fca09d60ffe1268
+    model_info:
+      mode: chat
+  - model_name: qwen-qwen3.6-plus-free
+    litellm_params:
+      model: openai/qwen/qwen3.6-plus:free
+      api_base: https://api.xkiro.com/v1
+      api_key: sk-xt-bfb923cf26ea494745b3c91776f1644b1fca09d60ffe1268
+    model_info:
+      mode: chat
+  - model_name: qwen-qwen3.6-max-preview-free
+    litellm_params:
+      model: openai/qwen/qwen3.6-max-preview:free
+      api_base: https://api.xkiro.com/v1
+      api_key: sk-xt-bfb923cf26ea494745b3c91776f1644b1fca09d60ffe1268
+    model_info:
+      mode: chat
+  - model_name: qwen-qwen3.6-27b-free
+    litellm_params:
+      model: openai/qwen/qwen3.6-27b:free
+      api_base: https://api.xkiro.com/v1
+      api_key: sk-xt-bfb923cf26ea494745b3c91776f1644b1fca09d60ffe1268
+    model_info:
+      mode: chat
+  - model_name: qwen-qwen3.5-plus-free
+    litellm_params:
+      model: openai/qwen/qwen3.5-plus:free
+      api_base: https://api.xkiro.com/v1
+      api_key: sk-xt-bfb923cf26ea494745b3c91776f1644b1fca09d60ffe1268
+    model_info:
+      mode: chat
+  - model_name: qwen-qwen3.5-omni-plus-free
+    litellm_params:
+      model: openai/qwen/qwen3.5-omni-plus:free
+      api_base: https://api.xkiro.com/v1
+      api_key: sk-xt-bfb923cf26ea494745b3c91776f1644b1fca09d60ffe1268
+    model_info:
+      mode: chat
+  - model_name: qwen-qwen3.6-35b-a3b-free
+    litellm_params:
+      model: openai/qwen/qwen3.6-35b-a3b:free
+      api_base: https://api.xkiro.com/v1
+      api_key: sk-xt-bfb923cf26ea494745b3c91776f1644b1fca09d60ffe1268
+    model_info:
+      mode: chat
+  - model_name: qwen-qwen3.5-flash-free
+    litellm_params:
+      model: openai/qwen/qwen3.5-flash:free
+      api_base: https://api.xkiro.com/v1
+      api_key: sk-xt-bfb923cf26ea494745b3c91776f1644b1fca09d60ffe1268
+    model_info:
+      mode: chat
+  - model_name: qwen-qwen3.5-397b-a17b-free
+    litellm_params:
+      model: openai/qwen/qwen3.5-397b-a17b:free
+      api_base: https://api.xkiro.com/v1
+      api_key: sk-xt-bfb923cf26ea494745b3c91776f1644b1fca09d60ffe1268
+    model_info:
+      mode: chat
+  - model_name: qwen-qwen3.5-omni-flash-free
+    litellm_params:
+      model: openai/qwen/qwen3.5-omni-flash:free
+      api_base: https://api.xkiro.com/v1
+      api_key: sk-xt-bfb923cf26ea494745b3c91776f1644b1fca09d60ffe1268
+    model_info:
+      mode: chat
+  - model_name: qwen-qwen3-max-free
+    litellm_params:
+      model: openai/qwen/qwen3-max:free
+      api_base: https://api.xkiro.com/v1
+      api_key: sk-xt-bfb923cf26ea494745b3c91776f1644b1fca09d60ffe1268
+    model_info:
+      mode: chat
+  - model_name: qwen-qwen-plus-2025-07-28-free
+    litellm_params:
+      model: openai/qwen/qwen-plus-2025-07-28:free
+      api_base: https://api.xkiro.com/v1
+      api_key: sk-xt-bfb923cf26ea494745b3c91776f1644b1fca09d60ffe1268
+    model_info:
+      mode: chat
+  - model_name: qwen-qwen3-coder-plus-free
+    litellm_params:
+      model: openai/qwen/qwen3-coder-plus:free
+      api_base: https://api.xkiro.com/v1
+      api_key: sk-xt-bfb923cf26ea494745b3c91776f1644b1fca09d60ffe1268
+    model_info:
+      mode: chat
+  - model_name: qwen-qwen3-vl-plus-free
+    litellm_params:
+      model: openai/qwen/qwen3-vl-plus:free
+      api_base: https://api.xkiro.com/v1
+      api_key: sk-xt-bfb923cf26ea494745b3c91776f1644b1fca09d60ffe1268
+    model_info:
+      mode: chat
+  - model_name: qwen-qwen3-omni-flash-free
+    litellm_params:
+      model: openai/qwen/qwen3-omni-flash:free
+      api_base: https://api.xkiro.com/v1
+      api_key: sk-xt-bfb923cf26ea494745b3c91776f1644b1fca09d60ffe1268
+    model_info:
+      mode: chat
+  - model_name: meta-muse-ember-1.1-free
+    litellm_params:
+      model: openai/meta/muse-ember-1.1:free
+      api_base: https://api.xkiro.com/v1
+      api_key: sk-xt-bfb923cf26ea494745b3c91776f1644b1fca09d60ffe1268
+    model_info:
+      mode: chat
+  - model_name: stealth-glyph-cluster-free
+    litellm_params:
+      model: openai/stealth/glyph-cluster:free
+      api_base: https://api.xkiro.com/v1
+      api_key: sk-xt-bfb923cf26ea494745b3c91776f1644b1fca09d60ffe1268
+    model_info:
+      mode: chat
+  - model_name: stealth-iceman-free
+    litellm_params:
+      model: openai/stealth/iceman:free
+      api_base: https://api.xkiro.com/v1
+      api_key: sk-xt-bfb923cf26ea494745b3c91776f1644b1fca09d60ffe1268
+    model_info:
+      mode: chat
+  - model_name: reflection-beam-contributor-free
+    litellm_params:
+      model: openai/reflection/beam-contributor:free
+      api_base: https://api.xkiro.com/v1
+      api_key: sk-xt-bfb923cf26ea494745b3c91776f1644b1fca09d60ffe1268
+    model_info:
+      mode: chat
+  - model_name: recursive-flint-v1.1-free
+    litellm_params:
+      model: openai/recursive/flint-v1.1:free
+      api_base: https://api.xkiro.com/v1
+      api_key: sk-xt-bfb923cf26ea494745b3c91776f1644b1fca09d60ffe1268
+    model_info:
+      mode: chat
+  - model_name: subquadratic-subq-savant-1.4-free
+    litellm_params:
+      model: openai/subquadratic/subq-savant-1.4:free
+      api_base: https://api.xkiro.com/v1
+      api_key: sk-xt-bfb923cf26ea494745b3c91776f1644b1fca09d60ffe1268
+    model_info:
+      mode: chat
+  - model_name: sensenova-sensenova-6.8-flash-lite
+    litellm_params:
+      model: openai/sensenova/sensenova-6.8-flash-lite
+      api_base: https://api.xkiro.com/v1
+      api_key: sk-xt-bfb923cf26ea494745b3c91776f1644b1fca09d60ffe1268
+    model_info:
+      mode: chat
+  - model_name: cohere-command-a-plus
+    litellm_params:
+      model: openai/cohere/command-a-plus
+      api_base: https://api.xkiro.com/v1
+      api_key: sk-xt-bfb923cf26ea494745b3c91776f1644b1fca09d60ffe1268
+    model_info:
+      mode: chat
+  - model_name: cohere-north-mini-code
+    litellm_params:
+      model: openai/cohere/north-mini-code
+      api_base: https://api.xkiro.com/v1
+      api_key: sk-xt-bfb923cf26ea494745b3c91776f1644b1fca09d60ffe1268
+    model_info:
+      mode: chat
+  - model_name: cohere-command-a-reasoning
+    litellm_params:
+      model: openai/cohere/command-a-reasoning
+      api_base: https://api.xkiro.com/v1
+      api_key: sk-xt-bfb923cf26ea494745b3c91776f1644b1fca09d60ffe1268
+    model_info:
+      mode: chat
+  - model_name: cohere-command-a-vision
+    litellm_params:
+      model: openai/cohere/command-a-vision
+      api_base: https://api.xkiro.com/v1
+      api_key: sk-xt-bfb923cf26ea494745b3c91776f1644b1fca09d60ffe1268
+    model_info:
+      mode: chat
+  - model_name: cohere-command-a
+    litellm_params:
+      model: openai/cohere/command-a
+      api_base: https://api.xkiro.com/v1
+      api_key: sk-xt-bfb923cf26ea494745b3c91776f1644b1fca09d60ffe1268
+    model_info:
+      mode: chat
+  - model_name: cohere-command-a-translate
+    litellm_params:
+      model: openai/cohere/command-a-translate
+      api_base: https://api.xkiro.com/v1
+      api_key: sk-xt-bfb923cf26ea494745b3c91776f1644b1fca09d60ffe1268
+    model_info:
+      mode: chat
+  - model_name: cohere-north-small-translate
+    litellm_params:
+      model: openai/cohere/north-small-translate
+      api_base: https://api.xkiro.com/v1
+      api_key: sk-xt-bfb923cf26ea494745b3c91776f1644b1fca09d60ffe1268
+    model_info:
+      mode: chat
+  - model_name: cohere-command-r-plus-08-2024
+    litellm_params:
+      model: openai/cohere/command-r-plus-08-2024
+      api_base: https://api.xkiro.com/v1
+      api_key: sk-xt-bfb923cf26ea494745b3c91776f1644b1fca09d60ffe1268
+    model_info:
+      mode: chat
+  - model_name: cohere-command-r-08-2024
+    litellm_params:
+      model: openai/cohere/command-r-08-2024
+      api_base: https://api.xkiro.com/v1
+      api_key: sk-xt-bfb923cf26ea494745b3c91776f1644b1fca09d60ffe1268
+    model_info:
+      mode: chat
+  - model_name: cohere-command-r7b-12-2024
+    litellm_params:
+      model: openai/cohere/command-r7b-12-2024
+      api_base: https://api.xkiro.com/v1
+      api_key: sk-xt-bfb923cf26ea494745b3c91776f1644b1fca09d60ffe1268
+    model_info:
+      mode: chat
+  - model_name: cohere-aya-expanse-32b
+    litellm_params:
+      model: openai/cohere/aya-expanse-32b
+      api_base: https://api.xkiro.com/v1
+      api_key: sk-xt-bfb923cf26ea494745b3c91776f1644b1fca09d60ffe1268
+    model_info:
+      mode: chat
+  - model_name: cohere-aya-vision-32b
+    litellm_params:
+      model: openai/cohere/aya-vision-32b
+      api_base: https://api.xkiro.com/v1
+      api_key: sk-xt-bfb923cf26ea494745b3c91776f1644b1fca09d60ffe1268
+    model_info:
+      mode: chat
+  - model_name: cohere-tiny-aya-global
+    litellm_params:
+      model: openai/cohere/tiny-aya-global
+      api_base: https://api.xkiro.com/v1
+      api_key: sk-xt-bfb923cf26ea494745b3c91776f1644b1fca09d60ffe1268
+    model_info:
+      mode: chat
+  - model_name: cohere-tiny-aya-earth
+    litellm_params:
+      model: openai/cohere/tiny-aya-earth
+      api_base: https://api.xkiro.com/v1
+      api_key: sk-xt-bfb923cf26ea494745b3c91776f1644b1fca09d60ffe1268
+    model_info:
+      mode: chat
+  - model_name: cohere-tiny-aya-fire
+    litellm_params:
+      model: openai/cohere/tiny-aya-fire
+      api_base: https://api.xkiro.com/v1
+      api_key: sk-xt-bfb923cf26ea494745b3c91776f1644b1fca09d60ffe1268
+    model_info:
+      mode: chat
+  - model_name: cohere-tiny-aya-water
+    litellm_params:
+      model: openai/cohere/tiny-aya-water
+      api_base: https://api.xkiro.com/v1
+      api_key: sk-xt-bfb923cf26ea494745b3c91776f1644b1fca09d60ffe1268
+    model_info:
+      mode: chat
+general_settings:
+  master_key: sk-local-free-2026
+litellm_settings:
+  drop_params: true
+  request_timeout: 600
