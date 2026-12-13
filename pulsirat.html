@@ -898,6 +898,8 @@
     vx = Math.max(-6, Math.min(6, vx));
     balanceX += vx * dt;
     balanceX = Math.max(-2.2, Math.min(2.2, balanceX));
+    // world leans with your balance so steering feels physical
+    stage.style.transform = 'rotate(' + (-balanceX * 2.2).toFixed(2) + 'deg) scale(1.06)';
 
     // wind gusts (not in the final seconds of the crossing)
     if (remainingSec < 10) {
