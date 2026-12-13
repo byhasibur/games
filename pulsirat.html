@@ -625,7 +625,7 @@
       qteIcon.textContent = '✕';
       qteLabel.textContent = 'STUMBLED!';
       qteKey.textContent = '';
-      var deadly = qte.type.indexOf('dodge') === 0 || DIFF[difficulty].deadlyMiss;
+      var deadly = DIFF[difficulty].deadlyMiss;
       if (deadly) {
         mistakes++;
         stage.classList.remove('shake');
