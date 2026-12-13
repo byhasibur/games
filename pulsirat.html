@@ -703,6 +703,7 @@
     if (state !== 'playing') return;
     state = 'over';
     hideGhosts();
+    stage.style.transform = '';
     video.pause();
     stage.classList.add('fallen');
     toneSlide(600, 70, 1.0, 0.14);
