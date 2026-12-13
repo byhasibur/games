@@ -800,9 +800,6 @@
     var el = document.getElementById(id);
     function on(e) {
       e.preventDefault(); initAudio(); keysHeld[prop] = true;
-      if (state === 'playing' && qte.active && qte.type.indexOf('dodge') === 0) {
-        resolveQte(prop === 'left' ? qte.type === 'dodgeR' : qte.type === 'dodgeL');
-      }
     }
     function off(e) { e.preventDefault(); keysHeld[prop] = false; }
     el.addEventListener('pointerdown', on);
