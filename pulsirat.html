@@ -961,11 +961,13 @@
     if (qte.active) {
       var remain = qte.deadline - gameTime;
       qteTimerFill.style.width = Math.max(0, remain / qte.window * 100) + '%';
-      if (remain <= 0) {
-        if (qte.type === 'dodgeL') resolveQte(balanceX >= 0.25);
-        else if (qte.type === 'dodgeR') resolveQte(balanceX <= -0.25);
-        else resolveQte(false);
-      }
+      // monster approaches from the front as the timer runs out
+      var fracDone = 1 - Math.max(0, remain) / qte.window;
+      var mEl = qte.type === 'snake' ? snakeEl : godzillaEl;
+      var mScale = 0.35 + fracDone * 1.05;
+      var mY = qte.type === 'snake' ? (-14 + fracDone * 18) : (-26 + fracDone * 30);
+      mEl.style.transform = 'translateX(-50%) scale(' + mScale.toFixed(3) + ') translateY(' + mY.toFixed(1) + 'px)';
+      if (remain <= 0) resolveQte(false);
     }
 
     // red flash decay
