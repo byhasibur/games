@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Games — hasiburrahman.site</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family:'Trebuchet MS', Verdana, sans-serif; color:#f5e9cf; min-height:100vh;
+    background:radial-gradient(ellipse at 50% -10%, #2b3a63 0%, #141a30 55%, #090d1c 100%);
+    padding:38px 18px 48px;
+  }
+  header { text-align:center; margin-bottom:34px; }
+  header .ar { font-family:'Traditional Arabic','Segoe UI',Tahoma,serif; font-size:34px; color:#ffe9b8; line-height:1.5; }
+  header h1 { font-size:clamp(30px,6vw,46px); color:#ffd678; letter-spacing:1px; margin:2px 0 6px; }
+  header p { opacity:.85; font-size:15px; }
+  .grid {
+    display:grid; grid-template-columns:repeat(auto-fit, minmax(250px, 1fr));
+    gap:18px; max-width:980px; margin:0 auto;
+  }
+  .card {
+    display:block; text-decoration:none; color:inherit;
+    background:rgba(20,16,34,.82); border:2px solid rgba(201,163,92,.65); border-radius:18px;
+    padding:26px 22px; transition:transform .18s ease, border-color .18s ease, box-shadow .18s ease;
+  }
+  .card:hover { transform:translateY(-5px); border-color:#ffd678; box-shadow:0 16px 38px rgba(0,0,0,.5); }
+  .card .icon { font-size:46px; margin-bottom:12px; }
+  .card h2 { font-size:22px; color:#ffd678; margin-bottom:8px; }
+  .card p { font-size:14px; line-height:1.55; opacity:.88; }
+  .card .play {
+    display:inline-block; margin-top:16px; background:linear-gradient(#ffcf5c,#e89b1c); color:#3a2400;
+    font-weight:bold; font-size:14px; padding:9px 22px; border-radius:999px;
+  }
+  footer { text-align:center; margin-top:36px; font-size:12px; opacity:.6; }
+</style>
+</head>
+<body>
+  <header>
+    <div class="ar">&#1571;&#1614;&#1587;&#1618;&#1578;&#1614;&#1594;&#1618;&#1601;&#1617;&#1616;&#1585;&#1615; &#1575;&#1604;&#1604;&#1617;&#1607;&#1614;</div>
+    <h1>GAMES</h1>
+    <p>Free browser games by Hasibur Rahman — no download, just play.</p>
+  </header>
+
+  <div class="grid">
+    <a class="card" href="temple-run.html">
+      <div class="icon">🏃</div>
+      <h2>Temple Rush</h2>
+      <p>Endless temple runner. Dodge barriers, grab coins, use power-ups and survive the zones.</p>
+      <span class="play">▶ Play</span>
+    </a>
+
+    <a class="card" href="pulsirat.html">
+      <div class="icon">🌉</div>
+      <h2>Pul-Sirat 3D</h2>
+      <p>Run across the Sirat bridge. Every step repeats Astaghfirullah — keep your balance, mind the wind, reach the light.</p>
+      <span class="play">▶ Play</span>
+    </a>
+
+    <a class="card" href="pulsirat-video.html">
+      <div class="icon">👻</div>
+      <h2>Pul-Sirat Video</h2>
+      <p>The crossing as a game: broken railings, ghosts and demons, deadly obstacles — tilt or steer to survive.</p>
+      <span class="play">▶ Play</span>
+    </a>
+  </div>
+
+  <footer>games.hasiburrahman.site</footer>
+</body>
+</html>
