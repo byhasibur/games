@@ -387,9 +387,15 @@
   var railRightEl = document.getElementById('railRight');
   var ghostLeftEl = document.getElementById('ghostLeft');
   var ghostRightEl = document.getElementById('ghostRight');
+  var snakeEl = document.getElementById('snakeEl');
+  var godzillaEl = document.getElementById('godzillaEl');
   function hideGhosts() {
     ghostLeftEl.classList.remove('show');
     ghostRightEl.classList.remove('show');
+    snakeEl.classList.remove('show');
+    godzillaEl.classList.remove('show');
+    snakeEl.style.transform = '';
+    godzillaEl.style.transform = '';
   }
   var footL = document.getElementById('footL');
   var footR = document.getElementById('footR');
