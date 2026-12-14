@@ -802,6 +802,7 @@
   document.getElementById('againBtn').addEventListener('click', startGame);
   document.getElementById('resumeBtn').addEventListener('click', togglePause);
   document.getElementById('pauseBtn').addEventListener('click', function () { initAudio(); togglePause(); });
+  document.getElementById('camBtn').addEventListener('click', function () { initAudio(); cycleCamera(); });
 
   var muteBtn = document.getElementById('muteBtn');
   function setMuted(m) {
