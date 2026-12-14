@@ -901,7 +901,7 @@
     vx = Math.max(-6, Math.min(6, vx));
     balanceX += vx * dt;
     balanceX = Math.max(-1.15, Math.min(1.15, balanceX));
-    // steering moves your viewpoint through the scene (NFS-style), not a meter
+    // body balance moves your viewpoint through the scene (NFS-style feel), not a meter
     stage.style.transform = 'translateX(' + (-balanceX * 54).toFixed(1) + 'px) rotate(' + (-balanceX * 1.8).toFixed(2) + 'deg) scale(1.12)';
 
     // wind gusts removed — steering is now purely player-driven
