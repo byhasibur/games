@@ -904,30 +904,9 @@
     // steering moves your viewpoint through the scene (NFS-style), not a meter
     stage.style.transform = 'translateX(' + (-balanceX * 54).toFixed(1) + 'px) rotate(' + (-balanceX * 1.8).toFixed(2) + 'deg) scale(1.12)';
 
-    // wind gusts (not in the final seconds of the crossing)
-    if (remainingSec < 10) {
-      gust.active = false; gust.warn = false; gust.timer = 6;
-    } else if (!gust.active && !gust.warn) {
-      gust.timer -= dt;
-      if (gust.timer <= 0) {
-        gust.warn = true; gust.warnT = 1.0;
-        gust.dir = Math.random() > 0.5 ? 1 : -1;
-        showToast(gust.dir > 0 ? 'WIND INCOMING →' : '← WIND INCOMING');
-        toneSlide(300, 520, 0.35, 0.06);
-      }
-    } else if (gust.warn) {
-      gust.warnT -= dt;
-      if (gust.warnT <= 0) {
-        gust.warn = false; gust.active = true;
-        gust.dur = 1.6 + Math.random() * 0.9;
-        showToast(gust.dir > 0 ? 'WIND →' : '← WIND');
-      }
-    } else if (gust.active) {
-      gust.dur -= dt;
-      if (gust.dur <= 0) { gust.active = false; gust.timer = randRange(D.gustEvery); }
-    }
-    // broken railing sections: lean to the cracked side = instant fall
-    if (!railing.active && gameTime >= railing.nextAt && remainingSec > 14) {
+    // wind gusts removed — steering is now purely player-driven
+    gust.active = false; gust.warn = false;
+    // broken railing removed with the balance meter
       railing.active = true;
       railing.side = Math.random() > 0.5 ? 1 : -1;
       railing.until = gameTime + randRange(D.railingDur);
