@@ -477,14 +477,12 @@
   var mouseTarget = 0, mouseActive = false;
   var ptrStartX = 0;
   var lastVoiceAt = -10, elapsedAll = 0;
-  // Camera viewpoints (NFS-style, adapted for a runner): 0=Far 1=Action 2=First-Person 3=Bumper
+  // Camera viewpoints (NFS-style, adapted for a runner): 0=Action 1=First-Person
   var CAM_MODES = [
-    { name: 'FAR', scale: 0.82, y: 0, roll: 1.2 },
     { name: 'ACTION', scale: 1.12, y: 0, roll: 2.4 },
-    { name: 'FIRST-PERSON', scale: 1.5, y: -30, roll: 1.6 },
-    { name: 'BUMPER', scale: 1.95, y: -85, roll: 1.0 }
+    { name: 'FIRST-PERSON', scale: 1.5, y: -30, roll: 1.6 }
   ];
-  var camMode = 1, camScaleCur = 1.12, camYCur = 0;
+  var camMode = 0, camScaleCur = 1.12, camYCur = 0;
   var isTouch = !!(window.matchMedia && window.matchMedia('(pointer: coarse)').matches);
   var tiltGamma = 0, tiltZero = 0, tiltCalibrated = false, tiltActive = false, lastTiltAt = -10, tiltListening = false;
 
