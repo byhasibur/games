@@ -831,6 +831,7 @@
     if (k === 'ArrowLeft' || k === 'a' || k === 'A') keysHeld.left = true;
     else if (k === 'ArrowRight' || k === 'd' || k === 'D') keysHeld.right = true;
     if (e.repeat) return;
+    if (k === 'c' || k === 'C' || k === 'v' || k === 'V') { cycleCamera(); return; }
     if (state === 'menu' && (k === ' ' || k === 'Enter')) { startGame(); return; }
     if ((state === 'over' || state === 'won') && k === 'Enter') { startGame(); return; }
     if (k === 'p' || k === 'P' || k === 'Escape') { togglePause(); return; }
