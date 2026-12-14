@@ -52,7 +52,7 @@
   .diffBtn.selected { background:linear-gradient(#ffcf5c,#e89b1c); color:#3a2400; border-color:#ffd678; }
   .diffBtn.hardBtn.selected { background:linear-gradient(#ff7a5c,#d63c1e); color:#fff; border-color:#ffb09a; }
   #toast {
-    position:absolute; top:31%; left:0; right:0; text-align:center;
+    position:absolute; top:39%; left:0; right:0; text-align:center;
     font-size:clamp(24px,6vw,40px); font-weight:bold; letter-spacing:3px; color:#ffd678;
     text-shadow:0 3px 0 #7a5410, 0 6px 18px rgba(0,0,0,.75);
     opacity:0; transition:opacity .5s; pointer-events:none; z-index:7;
@@ -948,6 +948,10 @@
     shoulders.scale.set(1.15, 0.62, 0.9);
     shoulders.position.y = 1.66;
     player.add(shoulders);
+    var hump = new THREE.Mesh(new THREE.SphereGeometry(0.3, 14, 10), robe);
+    hump.scale.set(1.05, 0.75, 0.65);
+    hump.position.set(0, 1.58, 0.3);
+    player.add(hump);
     var belt = new THREE.Mesh(new THREE.TorusGeometry(0.44, 0.055, 8, 22), beltM);
     belt.rotation.x = Math.PI / 2; belt.position.y = 1.24;
     player.add(belt);
@@ -965,7 +969,7 @@
       hand.position.y = -0.67; arm.add(hand);
     });
     var head = new THREE.Mesh(new THREE.SphereGeometry(0.27, 20, 16), skin);
-    head.position.set(0, 1.96, 0); player.add(head);
+    head.position.set(0, 1.92, -0.04); head.rotation.x = 0.35; player.add(head);
     var cap = new THREE.Mesh(new THREE.CylinderGeometry(0.24, 0.275, 0.21, 18), capM);
     cap.position.set(0, 2.18, 0); player.add(cap);
     var capBand = new THREE.Mesh(new THREE.TorusGeometry(0.275, 0.028, 8, 20), lambert(0xd8cfb8));
@@ -977,18 +981,18 @@
     beard.rotation.x = 0.25;
     player.add(beard);
     [-1, 1].forEach(function (s) {
-      var sideburn = new THREE.Mesh(new THREE.BoxGeometry(0.09, 0.32, 0.13), lambert(0xe8e4da));
-      sideburn.position.set(s * 0.24, 1.84, -0.08);
+      var sideburn = new THREE.Mesh(new THREE.BoxGeometry(0.09, 0.45, 0.13), lambert(0xe8e4da));
+      sideburn.position.set(s * 0.25, 1.8, -0.08);
       sideburn.rotation.z = -s * 0.12;
       player.add(sideburn);
     });
     // walking stick held outboard of the right hand, reaching the planks
     var stick = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.065, 1.15, 8), lambert(0x4a3016));
-    stick.position.set(0.1, -1.18, -0.1);
+    stick.position.set(0.16, -1.18, -0.22);
     stick.rotation.x = 0.08;
     armR.add(stick);
     var knob = new THREE.Mesh(new THREE.SphereGeometry(0.075, 10, 8), lambert(0x4a3016));
-    knob.position.set(0.1, -0.66, -0.08);
+    knob.position.set(0.16, -0.64, -0.18);
     armR.add(knob);
     player.traverse(function (o) { if (o.isMesh) o.castShadow = true; });
   })();
