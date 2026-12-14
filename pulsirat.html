@@ -617,37 +617,23 @@
   }
 
   function spawnQte() {
+    // Snake emerges from below the bridge through the railing and slithers across your path.
     qte.active = true;
     qte.attempts++;
-    qte.type = Math.random() > 0.5 ? 'snake' : 'godzilla';
+    qte.type = 'snake';
+    qte.side = Math.random() > 0.5 ? 1 : -1;
     qte.window = DIFF[difficulty].qteWindow;
     qte.deadline = gameTime + qte.window;
     qteCard.classList.remove('hidden', 'success', 'miss', 'slideQ', 'dangerQ');
     hideGhosts();
-    if (qte.type === 'snake') {
-      snakeEl.classList.add('show');
-      snakeEl.style.transform = 'translateX(-50%) scale(0.35)';
-      qteIcon.innerHTML = '&#9650;';
-      qteLabel.textContent = 'JUMP!';
-      qteKey.textContent = isTouch ? 'Swipe up!' : 'Press ↑ / SPACE or tap ▲';
-      showToast('SNAKE! JUMP!');
-      toneSlide(520, 760, 0.18, 0.07);
-    } else {
-      godzillaEl.classList.add('show');
-      godzillaEl.style.transform = 'translateX(-50%) scale(0.35)';
-      qteCard.classList.add('dangerQ');
-      qteIcon.innerHTML = '&#9660;';
-      qteLabel.textContent = 'SLIDE!';
-      qteKey.textContent = isTouch ? 'Swipe down!' : 'Press ↓ / S or tap ▼';
-      showToast('GODZILLA! SLIDE!');
-      toneSlide(160, 90, 0.3, 0.12);
-      // stomp shockwave knocks your balance
-      balanceX = Math.max(-1.15, Math.min(1.15, balanceX + (Math.random() > 0.5 ? 0.38 : -0.38)));
-      stage.classList.remove('shake');
-      void stage.offsetWidth;
-      stage.classList.add('shake');
-      setTimeout(function () { stage.classList.remove('shake'); }, 500);
-    }
+    snakeEl.classList.add('show');
+    snakeEl.style.transform = 'translateX(-50%) scale(0.5)';
+    qteIcon.innerHTML = '&#9650;';
+    qteLabel.textContent = 'JUMP!';
+    qteKey.textContent = isTouch ? 'Swipe up!' : 'Press ↑ / SPACE or tap ▲';
+    showToast('SNAKE! JUMP!');
+    hiss();
+    toneSlide(520, 760, 0.18, 0.05);
     qteTimerFill.style.width = '100%';
   }
   function scheduleNextQte() {
