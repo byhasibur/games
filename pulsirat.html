@@ -752,7 +752,7 @@
   }
   var emberGeo = new THREE.BufferGeometry();
   emberGeo.setAttribute('position', new THREE.BufferAttribute(emberPos, 3));
-  var emberMat = new THREE.PointsMaterial({ color: 0xffa63d, size: 0.14, transparent: true, opacity: 0.85, depthWrite: false, blending: THREE.AdditiveBlending });
+  var emberMat = new THREE.PointsMaterial({ color: 0xffa63d, size: 0.14, transparent: true, opacity: 0.5, depthWrite: false, blending: THREE.AdditiveBlending });
   scene.add(new THREE.Points(emberGeo, emberMat));
 
   // layered mountain ridges (painted silhouettes like the reference)
