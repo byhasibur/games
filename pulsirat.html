@@ -898,13 +898,11 @@
       if (mouseActive) vx += (mouseTarget - balanceX) * 18 * dt; // mouse position steer
       else vx += -balanceX * 3 * dt; // gently recentres when no input
     }
-    vx += Math.sin(gameTime * 0.9) * (0.8 + p * 1.8) * D.sway * dt;
-    if (gust.active) vx += gust.dir * D.gustForce * dt;
     vx = Math.max(-6, Math.min(6, vx));
     balanceX += vx * dt;
-    balanceX = Math.max(-2.2, Math.min(2.2, balanceX));
-    // world leans with your balance so steering feels physical
-    stage.style.transform = 'rotate(' + (-balanceX * 2.2).toFixed(2) + 'deg) scale(1.06)';
+    balanceX = Math.max(-1.15, Math.min(1.15, balanceX));
+    // steering moves your viewpoint through the scene (NFS-style), not a meter
+    stage.style.transform = 'translateX(' + (-balanceX * 54).toFixed(1) + 'px) rotate(' + (-balanceX * 1.8).toFixed(2) + 'deg) scale(1.12)';
 
     // wind gusts (not in the final seconds of the crossing)
     if (remainingSec < 10) {
