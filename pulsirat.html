@@ -95,6 +95,14 @@
   #godzillaEl { top:11%; width:min(360px, 68vw); }
   .monster.show { opacity:1; }
   .monster svg { width:100%; height:auto; display:block; }
+  .snake-tongue {
+    animation:tongueFlick .45s ease-in-out infinite alternate;
+    transform-origin:336px 44px; transform-box:view-box;
+  }
+  @keyframes tongueFlick {
+    from { transform:scaleX(.55); opacity:.55; }
+    to { transform:scaleX(1.12); opacity:1; }
+  }
   #diffRow { margin-top:14px; display:flex; gap:8px; justify-content:center; align-items:center; flex-wrap:wrap; }
   .diffLabel { font-size:11px; letter-spacing:2px; color:#ffd678; font-weight:bold; width:100%; }
   .diffBtn {
