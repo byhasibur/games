@@ -946,8 +946,12 @@
     vx = Math.max(-6, Math.min(6, vx));
     balanceX += vx * dt;
     balanceX = Math.max(-1.15, Math.min(1.15, balanceX));
-    // body balance moves your viewpoint through the scene (NFS-style feel), not a meter
-    stage.style.transform = 'translateX(' + (-balanceX * 68).toFixed(1) + 'px) rotate(' + (-balanceX * 2.4).toFixed(2) + 'deg) scale(1.12)';
+    // viewpoint moves with your balance (NFS-style), camera mode sets the base framing
+    var cm = CAM_MODES[camMode];
+    var camLerp = 1 - Math.exp(-6 * dt);
+    camScaleCur += (cm.scale - camScaleCur) * camLerp;
+    camYCur += (cm.y - camYCur) * camLerp;
+    stage.style.transform = 'translateX(' + (-balanceX * 68).toFixed(1) + 'px) translateY(' + camYCur.toFixed(1) + 'px) rotate(' + (-balanceX * cm.roll).toFixed(2) + 'deg) scale(' + camScaleCur.toFixed(3) + ')';
 
     // wind gusts removed — steering is now purely player-driven
     gust.active = false; gust.warn = false;
