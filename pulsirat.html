@@ -781,6 +781,12 @@
     winEl.classList.remove('hidden');
   }
 
+  function cycleCamera() {
+    camMode = (camMode + 1) % CAM_MODES.length;
+    if (state === 'playing') showToast('CAMERA: ' + CAM_MODES[camMode].name);
+    toneSlide(520, 720, 0.12, 0.05);
+  }
+
   function togglePause() {
     if (state === 'playing') {
       state = 'paused'; video.pause(); pauseEl.classList.remove('hidden');
