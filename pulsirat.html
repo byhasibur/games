@@ -556,6 +556,21 @@
     } catch (e) {}
   }
 
+  function hiss() {
+    if (!audioCtx || muted || !noiseBuffer) return;
+    try {
+      var t = audioCtx.currentTime;
+      var s = audioCtx.createBufferSource(); s.buffer = noiseBuffer; s.loop = true;
+      var f = audioCtx.createBiquadFilter(); f.type = 'bandpass'; f.frequency.value = 4200; f.Q.value = 0.8;
+      var g = audioCtx.createGain();
+      g.gain.setValueAtTime(0.0001, t);
+      g.gain.exponentialRampToValueAtTime(0.16, t + 0.08);
+      g.gain.exponentialRampToValueAtTime(0.001, t + 0.55);
+      s.connect(f); f.connect(g); g.connect(audioCtx.destination);
+      s.start(t, Math.random() * 0.5); s.stop(t + 0.6);
+    } catch (e) {}
+  }
+
   // ---------- Mobile tilt (gyroscope) ----------
   function onTilt(e) {
     if (e.gamma === null || e.gamma === undefined) return;
