@@ -255,21 +255,40 @@
   </svg>
 </div>
 <div id="snakeEl" class="monster">
-  <svg viewBox="0 0 320 190" xmlns="http://www.w3.org/2000/svg">
-    <ellipse cx="70" cy="158" rx="58" ry="22" fill="#2e6b34" stroke="#173d1e" stroke-width="4"/>
-    <ellipse cx="150" cy="166" rx="72" ry="24" fill="#357a3b" stroke="#173d1e" stroke-width="4"/>
-    <ellipse cx="232" cy="158" rx="56" ry="22" fill="#2e6b34" stroke="#173d1e" stroke-width="4"/>
-    <path d="M42 152 C86 92 142 172 198 108 C232 68 244 48 258 32" fill="none" stroke="#3f8a44" stroke-width="30" stroke-linecap="round"/>
-    <path d="M42 152 C86 92 142 172 198 108 C232 68 244 48 258 32" fill="none" stroke="#9fd08a" stroke-width="10" stroke-linecap="round" opacity=".65"/>
-    <circle cx="105" cy="128" r="7" fill="#173d1e" opacity=".5"/>
-    <circle cx="175" cy="132" r="6" fill="#173d1e" opacity=".5"/>
-    <circle cx="228" cy="82" r="6" fill="#173d1e" opacity=".5"/>
-    <path d="M238 16 L288 6 L306 26 L286 50 L246 44 Z" fill="#3f8a44" stroke="#173d1e" stroke-width="4"/>
-    <circle cx="268" cy="24" r="6" fill="#ffd23e"/>
-    <circle cx="286" cy="28" r="5" fill="#ffd23e"/>
-    <circle cx="268" cy="24" r="2.4" fill="#141420"/>
-    <circle cx="286" cy="28" r="2" fill="#141420"/>
-    <path d="M304 30 L322 36 M322 36 L330 28 M322 36 L332 44" fill="none" stroke="#e03428" stroke-width="4" stroke-linecap="round"/>
+  <svg viewBox="0 0 380 220" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="snakeBodyGrad" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#74ab58"/><stop offset=".55" stop-color="#3f702f"/><stop offset="1" stop-color="#26451d"/>
+      </linearGradient>
+      <linearGradient id="snakeHeadGrad" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#8ab56a"/><stop offset="1" stop-color="#4a7a38"/>
+      </linearGradient>
+    </defs>
+    <ellipse cx="72" cy="190" rx="50" ry="18" fill="none" stroke="url(#snakeBodyGrad)" stroke-width="24"/>
+    <path d="M18 178 C70 150 92 196 150 168 C205 142 225 105 262 72 C278 57 292 44 304 34" fill="none" stroke="url(#snakeBodyGrad)" stroke-width="34" stroke-linecap="round"/>
+    <path d="M18 178 C70 150 92 196 150 168 C205 142 225 105 262 72 C278 57 292 44 304 34" fill="none" stroke="#b9d89a" stroke-width="10" stroke-linecap="round" opacity=".30" transform="translate(0 -7)"/>
+    <path d="M18 178 C70 150 92 196 150 168 C205 142 225 105 262 72 C278 57 292 44 304 34" fill="none" stroke="#1e3a16" stroke-width="34" stroke-linecap="round" stroke-dasharray="3 26" opacity=".18"/>
+    <ellipse cx="98" cy="166" rx="16" ry="9" fill="#54371f" opacity=".8" transform="rotate(-24 98 166)"/>
+    <ellipse cx="168" cy="150" rx="16" ry="9" fill="#54371f" opacity=".8" transform="rotate(14 168 150)"/>
+    <ellipse cx="232" cy="104" rx="14" ry="8" fill="#54371f" opacity=".8" transform="rotate(-34 232 104)"/>
+    <circle cx="20" cy="176" r="7" fill="#54371f"/>
+    <circle cx="10" cy="170" r="5" fill="#6d4a2b"/>
+    <path d="M268 44 C290 58 318 56 334 44 C320 66 282 68 268 44 Z" fill="#33552a"/>
+    <path d="M272 42 L330 40 L322 54 C300 60 280 54 272 42 Z" fill="#4a0f0f"/>
+    <path d="M256 18 C282 4 318 10 336 30 C342 40 338 48 326 50 L278 52 C258 48 246 30 256 18 Z" fill="url(#snakeHeadGrad)" stroke="#1e3a16" stroke-width="3"/>
+    <path d="M272 22 q8 8 16 0 q8 8 16 0" fill="none" stroke="#26451d" stroke-width="2.4" opacity=".55"/>
+    <path d="M290 12 q8 8 16 0 q8 8 16 0" fill="none" stroke="#26451d" stroke-width="2.4" opacity=".45"/>
+    <path d="M292 22 L316 26 L306 34 L288 32 Z" fill="#26451d"/>
+    <ellipse cx="302" cy="38" rx="9" ry="11" fill="#ffb020" stroke="#141420" stroke-width="2"/>
+    <ellipse cx="303" cy="38" rx="2.5" ry="8" fill="#141420"/>
+    <circle cx="299" cy="34" r="2.5" fill="#ffffff"/>
+    <circle cx="322" cy="40" r="2" fill="#26451d"/>
+    <path d="M314 50 L322 50 L317 66 Z" fill="#f7f2df" stroke="#99936f" stroke-width=".6"/>
+    <path d="M296 52 L303 52 L299 66 Z" fill="#f7f2df" stroke="#99936f" stroke-width=".6"/>
+    <path d="M306 60 L312 60 L309 50 Z" fill="#f7f2df"/>
+    <g class="snake-tongue">
+      <path d="M336 44 L354 48 M354 48 L362 42 M354 48 L364 56" fill="none" stroke="#e03428" stroke-width="4" stroke-linecap="round"/>
+    </g>
   </svg>
 </div>
 <div id="godzillaEl" class="monster">
