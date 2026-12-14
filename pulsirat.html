@@ -643,7 +643,7 @@
       void stage.offsetWidth; // restart CSS animation
       stage.classList.add('shake');
       redFlash = 0.75;
-      balanceX = Math.max(-1.6, Math.min(1.6, balanceX + (Math.random() > 0.5 ? 0.55 : -0.55)));
+      balanceX = Math.max(-1.15, Math.min(1.15, balanceX + (Math.random() > 0.5 ? 0.55 : -0.55)));
       toneSlide(300, 90, 0.3, 0.12);
       if (mistakes >= 3) {
         hideQteSoon();
